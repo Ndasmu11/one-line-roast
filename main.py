@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "AI agents are so overhyped they wrote a press release about refactoring "
-    "their own vibes before shipping a single working line."
+    "Every AI agent demo is a magic trick where the rabbit is a for-loop "
+    "and the applause is a funding round."
 )
 
 OUT_DIR = "/output"
